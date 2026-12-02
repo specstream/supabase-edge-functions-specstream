@@ -1,0 +1,4 @@
+{
+  "lint": { "include": ["supabase/functions"] },
+  "fmt": { "include": ["supabase/functions"], "lineWidth": 140 }
+}

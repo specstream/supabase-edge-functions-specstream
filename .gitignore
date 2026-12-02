@@ -1,0 +1,6 @@
+.env
+supabase/.env
+supabase/functions/.env
+.supabase/
+supabase/.temp/
+node_modules/
